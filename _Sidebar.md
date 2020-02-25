@@ -1,5 +1,6 @@
 * [Home](https://github.com/AMGAS14/Galaxy-Platform/wiki)
 * Configuration
+* Tips : GitHub Flow
 * End to End Examples
 * FAQ : General
 * FAQ : Operational
