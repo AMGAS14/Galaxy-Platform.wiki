@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/AMGAS14/Galaxy-Platform/wiki)
 * Configuration
 * End to End Examples
 * FAQ : General
